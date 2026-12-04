@@ -7,7 +7,6 @@
 ## 🚀 About Me
 - 👀 Detail-oriented aspiring **Data Analyst** with hands-on experience in **Power BI, Excel, SQL, and Python**
 - 🤖 Trained in **AI-powered automation** through an Agentic AI and n8n bootcamp, with practical exposure to building automated workflows and API integrations
-- 🎓 Pursuing **BCA (Information Technology)** at Indira Gandhi National Open University (2022–2025)
 - 🌱 Currently exploring: **Agentic AI, n8n automations, and LLM applications in data analysis**
 - 🤝 Open to collaborate on: **Data Analysis Projects using Excel, SQL, Power BI, or Python**, and **AI workflow automation**
  
